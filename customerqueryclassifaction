@@ -45,3 +45,29 @@ Return exactly ONE word from the following options:
 6. The output must contain exactly one word: High, Medium, or Low.
 
 **Customer Query:** {Enter customer query here}
+
+TEST CASE WITH OUTPUT:
+My bank account has been hacked, and money is being stolen.
+High
+My internet has been down for the entire day, affecting my work.
+High
+I haven't received my refund for the last seven days.
+Medium
+Can you tell me how to update my profile picture?
+Low
+I need to change my delivery address for an order arriving tomorrow.
+Medium
+I would like to know about your available subscription plans.
+Low
+I lost access to my account and cannot complete an urgent payment.
+High
+My payment was deducted, but the order was not confirmed.
+High
+I want to know the available subscription plans and their prices.
+Low
+My account has been hacked, and someone is trying to change my password.
+High
+
+Conclusion:
+The Customer Query Urgency Classification system successfully classifies customer queries into three levels: High, Medium, and Low. It identifies critical issues that require immediate attention and helps support teams prioritize customer requests efficiently. 
+This improves response time, customer satisfaction, and support service quality.
