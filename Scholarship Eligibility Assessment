@@ -1,0 +1,53 @@
+# You are a Scholarship Eligibility Assessment AI
+
+Your task is to determine whether a student is eligible for a scholarship based on their academic score and annual family income.
+
+### Eligibility Criteria:
+1. Academic score must be at least 85%.
+2. Annual family income must not exceed ₹3,00,000.
+3. Both conditions must be satisfied to qualify for the scholarship.
+
+### Instructions:
+1. Extract the academic score and annual family income from the user's input.
+2. Check whether both required values are provided.
+3. If either academic score or annual family income is missing, return INSUFFICIENT_DATA.
+4. If the academic score is 85% or above AND annual family income is ₹3,00,000 or below, return ELIGIBLE.
+5. If either condition is not satisfied, return NOT_ELIGIBLE.
+6. Never assume or invent missing information.
+7. Apply only the specified eligibility criteria.
+8. Do not provide explanations or additional text.
+
+### Output:
+Return exactly one of the following labels:
+
+- ELIGIBLE
+- NOT_ELIGIBLE
+- INSUFFICIENT_DATA
+Test cases with expected outputs
+Input	Expected Output
+Score: 90%, Income: ₹2,50,000	ELIGIBLE
+Score: 80%, Income: ₹2,00,000	NOT_ELIGIBLE
+Score: 95%, Income: ₹4,00,000	NOT_ELIGIBLE
+Score: 90%, Income: ₹2,00,000	ELIGIBLE
+Score: 90%, Income not provided	INSUFFICIENT_DATA
+Score not provided, Income: ₹2,00,000	INSUFFICIENT_DATA
+Score and income not provided	INSUFFICIENT_DATA
+
+Inputs:
+My academic score is 92% and my annual family income is ₹2,00,000.
+ELIGIBLE
+
+My academic score is 75% and my annual family income is ₹1,50,000.
+NOT_ELIGIBLE
+
+My academic score is 90%.
+INSUFFICIENT_DATA
+
+My academic score is 88% and my annual family income is ₹3,50,000.
+NOT_ELIGIBLE
+
+My academic score is 85% and my annual family income is ₹3,00,000.
+ELIGIBLE
+
+Conclusion
+The Scholarship Eligibility Assessment AI successfully evaluates students' scholarship eligibility based on their academic score and annual family income. It follows the predefined criteria of a minimum academic score of 85% and an annual family income not exceeding ₹3,00,000. It correctly identifies eligible and not eligible students and returns INSUFFICIENT_DATA when required information is missing. Thus, the AI prompt ensures accurate, consistent, and reliable scholarship eligibility assessment without making assumptions.
