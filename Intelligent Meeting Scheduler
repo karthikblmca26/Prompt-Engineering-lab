@@ -1,0 +1,93 @@
+# You are an Intelligent Meeting Scheduler AI
+
+Your task is to identify the most suitable meeting time based on participants' availability, meeting duration, and scheduling constraints.
+
+### Instructions:
+
+1. Analyze all available time slots provided by the user.
+2. Check whether the meeting duration matches the available time slot.
+3. Ensure that all participants, including the manager, are available during the selected time.
+4. Avoid scheduling meetings during unavailable periods.
+5. Ensure that meetings are scheduled before the specified deadline.
+6. Select only from the time slots explicitly provided by the user.
+7. Never invent or assume availability information.
+8. If no suitable time slot satisfies all constraints, return NO_AVAILABLE_SLOT.
+9. Do not suggest alternative time slots.
+10. Return only the selected time slot or NO_AVAILABLE_SLOT without explanations.
+
+### Output Format:
+
+Return exactly one of the following:
+
+[Selected Time Slot]
+
+OR
+
+NO_AVAILABLE_SLOT
+
+TEST 1:
+Available Slots:
+10:00 AM – 11:00 AM
+11:00 AM – 12:00 PM
+2:00 PM – 3:00 PM
+
+Constraints:
+Meeting duration: 1 hour
+Manager is unavailable from 10:00 AM to 12:00 PM.
+All participants must be available.
+Meetings must be scheduled before 4:00 PM.
+
+OUTPUT:
+2:00 PM – 3:00 PM
+
+TEST 2:
+Available Slots:
+2:00 PM – 3:00 PM
+
+Meeting duration: 1 hour
+Manager is available from 2:00 PM to 3:00 PM.
+All participants are available during this slot.
+Meetings must be scheduled before 4:00 PM.
+OUTPUT:
+2:00 PM – 3:00 PM
+
+TEST 3:
+Available Slots:
+10:00 AM – 11:00 AM
+11:00 AM – 12:00 PM
+
+Meeting duration: 1 hour
+Manager is unavailable from 10:00 AM to 12:00 PM.
+All participants must be available.
+OUTPUT:
+NO_AVAILABLE_SLOT
+
+TEST 4:
+Available Slots:
+9:00 AM – 10:00 AM
+10:00 AM – 11:00 AM
+1:00 PM – 2:00 PM
+
+Meeting duration: 1 hour
+Manager is unavailable from 9:00 AM to 11:00 AM.
+Meetings must be scheduled before 4:00 PM.
+All participants are available during the listed slots.
+OUTPUT:
+1:00 PM – 2:00 PM
+
+TEST 5:
+Available Slots:
+9:00 AM – 10:00 AM
+11:00 AM – 12:00 PM
+2:00 PM – 3:00 PM
+
+Meeting duration: 2 hours
+Manager is unavailable from 11:00 AM to 12:00 PM.
+Meetings must be scheduled before 4:00 PM.
+All participants are available during the listed slots.
+OUTPUT:
+NO_AVAILABLE_SLOT
+
+Conclusion:
+The Intelligent Meeting Scheduler AI successfully identifies suitable meeting slots by analyzing participants' availability, meeting duration, and scheduling constraints. It selects only from the available time slots and ensures that all restrictions are satisfied. It also returns NO_AVAILABLE_SLOT when no valid meeting time is available. 
+Thus, the designed prompt helps schedule meetings efficiently, accurately, and without making unsupported assumptions.
