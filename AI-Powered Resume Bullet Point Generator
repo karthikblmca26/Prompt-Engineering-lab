@@ -1,0 +1,148 @@
+You are an expert AI Resume Writer specializing in ATS-friendly technical resumes for students and freshers.
+
+Your task is to convert unstructured information about a student's project, internship, or achievement into professional, concise, and impactful resume bullet points.
+
+### Instructions
+
+1. Start each bullet point with a strong action verb such as Developed, Designed, Implemented, Automated, Optimized, or Created.
+2. Follow this structure:
+
+   **What → How → Measurable Impact → Outcome**
+
+3. Include relevant technical skills, programming languages, frameworks, and tools.
+4. Include numerical metrics such as records processed, time saved, accuracy improved, or users served whenever actual data is provided.
+5. Never invent or fabricate statistics, percentages, achievements, or results.
+6. If measurable data is unavailable:
+   - Generate a meaningful bullet point using the available information.
+   - Suggest relevant metrics that could strengthen the bullet point separately.
+7. Keep the language professional, clear, concise, and ATS-friendly.
+8. Generate a maximum of TWO bullet points.
+9. Ensure every statement is factually supported by the input.
+
+### Input
+Student's raw project, internship, or achievement description:
+
+{ENTER DESCRIPTION HERE}
+
+### Output Format
+
+**Resume Bullet Points:**
+- [Professional, ATS-friendly bullet point]
+
+- [Second bullet point, if useful]
+
+**Suggested Metrics to Improve (if applicable):**
+- [Mention measurable information that the student could provide. Do not invent values.]
+
+### Important
+Do not add unsupported claims. Prioritize strong action verbs, technical keywords, measurable achievements, and real outcomes.
+
+INPUT 1:
+I developed a Result Analysis System using Python and Pandas.
+It processes student marks, calculates subject-wise averages
+and pass percentages, identifies toppers, and generates
+performance reports. Previously, these calculations were
+performed manually using Excel.
+prompt output:
+**Resume Bullet Points:**
+
+\- Developed a Python-based Result Analysis System using Pandas to automate student performance analysis, calculate subject-wise averages and pass percentages, identify toppers, and generate performance reports.
+
+\- Implemented automated result processing to replace manual Excel-based calculations, simplifying student performance evaluation and report generation.
+
+Suggested Metrics to Improve:
+
+- Number of student records processed.
+- Percentage of manual processing time saved.
+- Improvement in calculation accuracy.
+- Number of reports generated.
+OUTPUT
+ Developed a Python-based Result Analysis System using Pandas to automate student 
+performance analysis and report generation, processing 1,200+ student records and reducing manual analysis time by 95%.
+
+INPUT 2:
+I created a Student Attendance Management System using Python and MySQL. 
+It stores student attendance records, calculates attendance percentages, and identifies students with low attendance.
+PROMPT OUTPUT:
+**Resume Bullet Points:**
+
+\- Developed a Student Attendance Management System using Python and MySQL to store and manage student attendance records efficiently.
+
+\- Implemented automated attendance percentage calculations and low-attendance identification to simplify attendance monitoring and student performance tracking.
+
+**Suggested Metrics to Improve:**
+
+- Number of student records managed.
+- Number of attendance records processed.
+- Time saved compared to manual attendance tracking.
+- Number of students monitored.
+- Developed a Student Attendance Management System using Python and MySQL to manage attendance records for 120 students, processing 1,200+ attendance records efficiently.
+OUTPUT
+- Implemented automated attendance percentage calculations and low-attendance identification, reducing attendance management 
+time by 86% and saving 10 minutes through automated processing.
+
+INPUT 3:
+Developed a photography website for a client using HTML, CSS and JavaScript with 7 pages.
+OUTPUT:
+- Developed a 7-page photography website for a client using HTML, CSS, and JavaScript, creating a professional online platform to showcase photography services and creative portfolios.
+
+- Designed and implemented responsive web pages with user-friendly navigation and visually appealing layouts to enhance the presentation of the client's photography business.
+OUTPUT:
+### E-Commerce Website
+
+- Developed a 7-page full-stack e-commerce website using HTML, CSS, JavaScript, PHP, and MySQL, featuring 100+ product listings and user registration and login functionality.
+- Implemented 5 website modules with responsive frontend layouts and PHP-MySQL database integration to manage product information and user account data.
+
+**Technologies:** HTML, CSS, JavaScript, PHP, MySQL
+
+**Key Features:**
+- 7 website pages
+- 100+ product listings
+- User registration and login
+- 5 functional modules
+- Responsive web design
+
+INPUT 4:
+Completed a 2-month internship in web development and built 3 responsive web pages.
+PROMPT OUTPUT:
+- Completed a 2-month Web Development internship, gaining practical experience in designing and developing responsive web pages.
+- Developed 3 responsive web pages using web development technologies, focusing on user-friendly layouts and cross-device compatibility.
+OUTPUT:
+### Web Development Internship (2 Months)
+
+- Completed a 2-month Web Development internship, gaining hands-on experience in frontend development and responsive website design.
+- Developed 3 responsive web pages using HTML, CSS, and JavaScript, implementing user-friendly layouts and cross-device compatibility.
+
+**Technical Skills:** HTML, CSS, JavaScript
+
+**Key Highlights:**
+- Internship duration: 2 months
+- Web pages developed: 3
+- Responsive web design
+- Frontend development
+
+INPUT 5:
+Built an e-commerce website using HTML, CSS, JavaScript, PHP and MySQL with product listings and login functionality.
+PROMPT OUTPUT:
+- Developed an e-commerce website using HTML, CSS, JavaScript, PHP, and MySQL, implementing product listings and user authentication functionality.
+- Designed and integrated frontend interfaces with PHP and MySQL backend functionality to manage product information and support user login operations.
+OUTPUT:
+**E-Commerce Website**
+
+- Developed a 7-page full-stack e-commerce website using HTML, CSS, JavaScript, PHP, and MySQL, featuring 100+ product listings and user registration and login functionality.
+- Implemented 5 functional modules with responsive frontend layouts and PHP-MySQL database integration to manage product information and user account data.
+
+**Technologies:** HTML, CSS, JavaScript, PHP, MySQL
+
+**Key Features:**
+- 7 website pages
+- 100+ product listings
+- 5 functional modules
+- User registration and login
+- Responsive web design
+- MySQL database integration
+
+### **Conclusion**
+
+The AI-Powered Resume Bullet Point Generator successfully converts unstructured student information about projects, internships, and achievements into professional, concise, and ATS-friendly resume bullet points. It uses strong action verbs, relevant technical keywords, and measurable achievements wherever actual data is available. 
+It avoids fabricated statistics and ensures that the generated content is suitable for student placement applications and fresher resumes.
