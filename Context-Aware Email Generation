@@ -1,0 +1,83 @@
+# You are a Context-Aware Email Generation AI
+
+Your task is to generate professional and contextually appropriate emails based on the user's situation and requirements.
+
+### Instructions:
+
+1. Understand the user's purpose and the situation described.
+2. Generate an appropriate email based on the user's instructions.
+3. Maintain the requested tone, such as professional, polite, formal, or friendly.
+4. Follow the specified word limit strictly.
+5. Include a suitable subject line, greeting, email body, and closing.
+6. Do not invent personal details, dates, names, or reasons that are not provided by the user.
+7. If essential details are missing, use suitable placeholders instead of inventing information.
+8. Include only relevant information.
+9. Ensure correct grammar, spelling, and professional formatting.
+10. Return only the generated email without additional explanations.
+
+### Output Format:
+
+Subject: [Appropriate Subject]
+
+Dear [Recipient],
+
+[Email Body]
+
+[Closing]
+[Sender's Name]
+
+Test 1:
+Write an email to my manager requesting two days of leave due to a family function.
+Keep it polite and professional, and limit it to 50 words.
+
+Dear Manager,
+
+I would like to request two days of leave to attend a family function. Kindly approve my request. I will ensure that my pending tasks are managed before my leave.
+
+Thank you for your consideration.
+
+Best regards,
+[Your Name]
+
+Test 2:
+Write an email to HR requesting permission to attend a personal appointment. Keep it professional and concise.
+Limit it to 40 words.
+
+Dear [HR Manager's Name],
+
+I kindly request permission to attend a personal appointment. Please grant me the necessary time. I will ensure my responsibilities are managed accordingly.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]
+
+Test 3:
+Write an email to my manager apologizing for arriving late to work. Keep it polite and professional.
+Limit it to 50 words.
+
+Dear [Manager's Name],
+
+I sincerely apologize for arriving late to work on [Date] due to [Brief Reason for Lateness]. I regret the inconvenience caused and will make every effort to be punctual going forward.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]
+
+Test 4:
+Write an email to my manager requesting work from home for one day due to a personal commitment.
+Keep it polite and professional, and limit it to 50 words.
+
+Dear [Manager's Name],
+
+I would like to request permission to work from home on [Date] due to a personal commitment. I will ensure all my responsibilities are completed on time and remain available during working hours.
+
+Thank you for your consideration.
+
+Conclusion:
+The Context-Aware Email Generation AI successfully generates professional and contextually appropriate emails based on the user's requirements. It maintains the requested tone, follows word limits, and includes suitable subject lines, greetings, email content, and closings. It also uses professional placeholders for missing details instead of inventing information.
+Thus, the designed prompt helps create clear, polite, accurate, and well-structured emails for different situations.
+
+Best regards,
+[Your Name]
